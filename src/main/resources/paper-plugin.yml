@@ -1,0 +1,27 @@
+name: PeakBans
+version: '${version}'
+main: ru.antag0nis1.peakbans.PeakBansPlugin
+api-version: '1.21'
+authors: [Antag0nis1]
+description: A powerful and flexible punishment plugin using SQLite and Discord Webhooks.
+website: https://t.me/Precollivood
+
+commands:
+  ban:
+    description: "Заблокировать игрока навсегда"
+    permission: "peakbans.command.ban"
+  tempban:
+    description: "Заблокировать игрока на время"
+    permission: "peakbans.command.tempban"
+  unban:
+    description: "Разблокировать игрока"
+    permission: "peakbans.command.unban"
+  mute:
+    description: "Замутить игрока навсегда"
+    permission: "peakbans.command.mute"
+  tempmute:
+    description: "Замутить игрока на время"
+    permission: "peakbans.command.tempmute"
+  unmute:
+    description: "Размутить игрока"
+    permission: "peakbans.command.unmute"

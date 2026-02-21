@@ -1,0 +1,16 @@
+prefix: "<dark_gray>[<gradient:green:dark_green>PeakBans</gradient>] <gray>"
+no-permission: "<red>У вас нет прав для использования этой команды."
+
+messages:
+  database-error: "<red>Произошла ошибка при работе с базой данных. Обратитесь к администратору."
+  player-not-found: "<red>Игрок <yellow>%player%</yellow> не найден."
+  
+bans:
+  success: "<green>Игрок <yellow>%player%</yellow> был <red>заблокирован</red> по причине: <white>%reason%"
+  broadcast: "<red>Игрок <yellow>%player%</yellow> был заблокирован администратором <gold>%admin%</gold>. Причина: <white>%reason%"
+  login-deny: "<red>Вы заблокированы на этом сервере!\n\n<gray>Причина: <white>%reason%\n<gray>Администратор: <gold>%admin%\n<gray>Срок: <yellow>%duration%\n\n<gray>Апелляции в Discord: <aqua>discord.gg/precollivood"
+
+mutes:
+  success: "<green>Игрок <yellow>%player%</yellow> был <red>замучен</red> по причине: <white>%reason%"
+  broadcast: "<red>Игрок <yellow>%player%</yellow> был замучен администратором <gold>%admin%</gold>. Причина: <white>%reason%"
+  chat-deny: "<red>Вы замучены!\n<gray>Причина: <white>%reason% <gray>| Осталось: <yellow>%duration%"

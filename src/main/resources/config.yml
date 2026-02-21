@@ -1,0 +1,15 @@
+# PeakBans by Antag0nis1
+# Версия: 1.0.0
+
+discord:
+  enabled: true
+  webhook-url: "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL_HERE"
+  
+settings:
+  # Формат времени, используемый при отображении сроков
+  date-format: "dd.MM.yyyy HH:mm:ss"
+  timezone: "Europe/Moscow"
+  
+  # Ограничения по умолчанию, если не настроены пермишены
+  default-ban-limit: "30d"
+  default-mute-limit: "7d"

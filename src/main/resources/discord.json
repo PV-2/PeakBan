@@ -1,0 +1,26 @@
+{
+  "bans": {
+    "username": "PeakBans | Защита",
+    "avatar_url": "https://mc-heads.net/avatar/%player_uuid%/100",
+    "embeds": [
+      {
+        "title": "Игрок **%player%** заблокирован!",
+        "description": "**Администратор:** %admin%\n**Причина:** %reason%\n**Срок:** %duration%\n\n> Апелляцию можно подать в соответствующем канале.",
+        "color": 16711680,
+        "timestamp": "%timestamp%"
+      }
+    ]
+  },
+  "mutes": {
+    "username": "PeakBans | Защита",
+    "avatar_url": "https://mc-heads.net/avatar/%player_uuid%/100",
+    "embeds": [
+      {
+        "title": "Игрок **%player%** заглушен",
+        "description": "**Администратор:** %admin%\n**Причина:** %reason%\n**Срок:** %duration%",
+        "color": 16753920,
+        "timestamp": "%timestamp%"
+      }
+    ]
+  }
+}
